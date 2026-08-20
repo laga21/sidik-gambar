@@ -1,0 +1,9 @@
+torch
+torchvision
+transformers
+opencv-python-headless
+pillow
+numpy
+gradio
+google-genai
+reportlab
